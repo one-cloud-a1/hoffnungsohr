@@ -1,18 +1,36 @@
 {
-  "updated": "2026-12-01T22:45:31.023Z",
+  "updated": "2026-12-08T15:36:54.078Z",
   "place_id": "ChIJOyb0JpDZvkcRU6e2qATIyhE",
   "name": "Hoffnungsohr Hörgeräte",
   "rating": 4.8,
-  "total": 9,
+  "total": 11,
   "url": "https://maps.google.com/?cid=1282056966276294483",
   "reviews": [
+    {
+      "author_name": "Armin Claus",
+      "author_url": "https://www.google.com/maps/contrib/117440677010516636463/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLVBMmCy63yS5epmgaIM9F5GMwW3HeVF7nhigPGdb6dXP-BzA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "text": "Als von einer Hörminderung neu betroffener Mensch war ich nach Rücksprache mit bereits Hörgeräte tragenden Freunden auf der Suche nach einem Hörgeräte – Fachmann, der für mich ortsnah und markenunabhängig neutral professionell beraten konnte. Genau das habe ich bei Hoffnungsohr und in der Person von Herrn Penzel gefunden. In mehreren sehr ausführlichen Sitzungen nahm er sich sehr viel Zeit, alle meine zwischenzeitlich auch kritischen Rückfragen als „Hörgeräte-Neuling“ sorgfältig zu beantworten.\nDas gemeinsam dann ausgewählte Gerät wirkt sich gerade auf meinen beruflichen Alltag sehr positiv aus und bewährt sich vollumfänglich. Ich bin auch froh, diese Anlaufstelle für die auch zukünftig notwendigen „Servicetermine“ zu haben.",
+      "relative_time": "in der letzten Woche",
+      "time": 1796722391
+    },
+    {
+      "author_name": "Adelina Pigozzo",
+      "author_url": "https://www.google.com/maps/contrib/110675933462268630284/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLnLXJurMoCjCwq5LLgKPavjWZylL63WLPosYfHYvkog8MIjw=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "text": "Sehr freundliche und kompetente Beratung! Man nimmt sich viel Zeit, geht auf individuelle Wünsche und Bedürfnisse ein und erklärt alles verständlich. Ich habe mich von Anfang an sehr wohl und bestens aufgehoben gefühlt. Hier stehen Menschlichkeit, Geduld und Service an erster Stelle. Vielen Dank für die tolle Betreuung – eine absolute Herzensempfehlung! :)",
+      "relative_time": "in der letzten Woche",
+      "time": 1796657771
+    },
     {
       "author_name": "Leonie Meder",
       "author_url": "https://www.google.com/maps/contrib/115200409744269283190/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKVlioAJ_CPwc5VlDzg744T5YN-6kUAjWsd0PFvtQ70eHOi6A=s128-c0x00000000-cc-rp-mo",
       "rating": 3,
       "text": "Ich war  sicher nicht  die leichteste Kundin für  Herrn Penzel !!!\nHab mich sowas von schwer getan das Hörgerät  anzunehmen. Aber Herr Penzel hat mit Freundlichkeit ,  Geduld und Fachwissen  erreicht ....ich  trage es !\nDa geh ich wieder hin.\nDanke",
-      "relative_time": "in der letzten Woche",
+      "relative_time": "vor einer Woche",
       "time": 1795693840
     },
     {
@@ -32,24 +50,6 @@
       "text": "Wir waren mit der Beratung bei Hoffnungsohr rundum zufrieden. Die Beratung war sehr ausführlich und verständlich. Besonders schön fand ich, dass mein Kind sich von Anfang an wohlgefühlt hat und sehr freundlich und geduldig behandelt wurde.\n\nHerr Penzel war ausgesprochen nett, hilfsbereit und kompetent und hat sich viel Zeit für unsere Fragen genommen. Man fühlt sich hier wirklich gut aufgehoben und ernst genommen.\n\nWir würden Hoffnungsohr jederzeit weiterempfehlen und kommen bei Bedarf sehr gerne wieder! 😊",
       "relative_time": "vor 2 Monaten",
       "time": 1790956690
-    },
-    {
-      "author_name": "Irina Weinen",
-      "author_url": "https://www.google.com/maps/contrib/108165912746023457723/reviews",
-      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLn0T_Z1KgiXmoGlZ9384CD6-QsFsAeJX5CfYT9sweHRW7exg=s128-c0x00000000-cc-rp-mo",
-      "rating": 5,
-      "text": "Wir waren hier, um für unseren Sohn einen Wasserschutz (nach Paukenröhrchen OP) anfertigen zu lassen. Herr Penzel war sehr freundlich, hat sich ganz viel Zeit für uns genommen und alles sehr kindgerecht erklärt. Wir kommen sicher wieder, vielen Dank!",
-      "relative_time": "vor 2 Monaten",
-      "time": 1790946473
-    },
-    {
-      "author_name": "Diana Traut",
-      "author_url": "https://www.google.com/maps/contrib/111232074811883139404/reviews",
-      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKg8Ec32EDb1dwfk8sfC0twffHZmzB1eqgJ1ps_K5KUi539bA=s128-c0x00000000-cc-rp-mo",
-      "rating": 5,
-      "text": "Super! Wirklich hilfreich und freundliche Beratung!",
-      "relative_time": "vor 3 Monaten",
-      "time": 1786302909
     }
   ]
 }
